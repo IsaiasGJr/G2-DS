@@ -1,0 +1,15 @@
+{
+  "name": "rf-recuperacao-de-acesso",
+  "version": "1.0.0",
+  "description": "Implementação do RF Recuperação de Acesso (link com prazo, uso único, login automático, painel do administrador)",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "dev": "node --disable-warning=ExperimentalWarning src/server.js --dev-mailbox",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 \"test/**/*.test.js\""
+  }
+}

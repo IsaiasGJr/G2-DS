@@ -1,0 +1,29 @@
+# Dependências (o projeto não usa nenhuma, mas por segurança)
+node_modules/
+
+# Banco de dados local: contém usuários de teste e e-mails com links de recuperação
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Configurações locais e pessoais do Claude Code (o .claude/launch.json é do projeto e fica)
+.claude/settings.local.json
+
+# Logs e relatórios
+*.log
+npm-debug.log*
+coverage/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
